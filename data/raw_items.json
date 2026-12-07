@@ -1,113 +1,5 @@
 [
   {
-    "id": "f5b044c90bd12b0b",
-    "source_id": "eurlex_oj_l",
-    "fonte": "EUR-Lex — Gazzetta UE (Serie L)",
-    "paese": "EU",
-    "titolo_originale": "CELEX:22026D1985: Decision of the EEA Joint Committee No 162/2026 of 5 June 2026 amending Annex I (Veterinary and phytosanitary matters) to the EEA Agreement [2026/1985]",
-    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:22026D1985",
-    "pubblicato": "2026-09-24T00:00:00+02:00",
-    "summary_raw": "",
-    "fetched_at": "2026-09-24T08:50:55.391988+00:00",
-    "processed": false
-  },
-  {
-    "id": "c296ee6b342dcab6",
-    "source_id": "eurlex_oj_l",
-    "fonte": "EUR-Lex — Gazzetta UE (Serie L)",
-    "paese": "EU",
-    "titolo_originale": "CELEX:22026D1980: Decision of the EEA Joint Committee No 157/2026 of 5 June 2026 amending Annex I (Veterinary and phytosanitary matters) to the EEA Agreement [2026/1980]",
-    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:22026D1980",
-    "pubblicato": "2026-09-24T00:00:00+02:00",
-    "summary_raw": "",
-    "fetched_at": "2026-09-24T08:50:55.392066+00:00",
-    "processed": false
-  },
-  {
-    "id": "dfa4719adb143187",
-    "source_id": "eurlex_oj_l",
-    "fonte": "EUR-Lex — Gazzetta UE (Serie L)",
-    "paese": "EU",
-    "titolo_originale": "CELEX:22026D2000: Decision of the EEA Joint Committee No 180/2026 of 5 June 2026 amending Annex XX (Environment) to the EEA Agreement [2026/2000]",
-    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:22026D2000",
-    "pubblicato": "2026-09-24T00:00:00+02:00",
-    "summary_raw": "",
-    "fetched_at": "2026-09-24T08:50:55.392149+00:00",
-    "processed": false
-  },
-  {
-    "id": "2b5c242415efc80b",
-    "source_id": "eurlex_oj_l",
-    "fonte": "EUR-Lex — Gazzetta UE (Serie L)",
-    "paese": "EU",
-    "titolo_originale": "CELEX:32026D2114: Commission Decision (EU) 2026/2114 of 7 April 2026 on the measure State aid SA.44678 (2022/C) (ex 2018/N) – Modification of aid for LNG Terminal in Lithuania implemented by Lithuania (notified under document C(2026) 2114)",
-    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2114",
-    "pubblicato": "2026-09-24T00:00:00+02:00",
-    "summary_raw": "",
-    "fetched_at": "2026-09-24T08:50:55.392228+00:00",
-    "processed": false
-  },
-  {
-    "id": "35f2721e0e74767e",
-    "source_id": "eurlex_oj_l",
-    "fonte": "EUR-Lex — Gazzetta UE (Serie L)",
-    "paese": "EU",
-    "titolo_originale": "CELEX:22026D2006: Decision of the EEA Joint Committee No 171/2026 of 5 June 2026 amending Annex II (Technical regulations, standards, testing and certification) to the EEA Agreement [2026/2006]",
-    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:22026D2006",
-    "pubblicato": "2026-09-24T00:00:00+02:00",
-    "summary_raw": "",
-    "fetched_at": "2026-09-24T08:50:55.392309+00:00",
-    "processed": false
-  },
-  {
-    "id": "b47ff1c38aa5f46e",
-    "source_id": "eurlex_oj_l",
-    "fonte": "EUR-Lex — Gazzetta UE (Serie L)",
-    "paese": "EU",
-    "titolo_originale": "CELEX:22026D1994: Decision of the EEA Joint Committee No 187/2026 of 5 June 2026 amending Protocol 31 to the EEA Agreement, on cooperation in specific fields outside the four freedoms [2026/1994]",
-    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:22026D1994",
-    "pubblicato": "2026-09-24T00:00:00+02:00",
-    "summary_raw": "",
-    "fetched_at": "2026-09-24T08:50:55.392389+00:00",
-    "processed": false
-  },
-  {
-    "id": "eb57fe257f2916c3",
-    "source_id": "eurlex_oj_l",
-    "fonte": "EUR-Lex — Gazzetta UE (Serie L)",
-    "paese": "EU",
-    "titolo_originale": "CELEX:32026D2159: Political and Security Committee Decision (CFSP) 2026/2159 of 22 September 2026 extending the mandate of the Head of Mission of the European Union Police Mission for the Palestinian Territories (EUPOL COPPS) (EUPOL COPPS/2/2026)",
-    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2159",
-    "pubblicato": "2026-09-24T00:00:00+02:00",
-    "summary_raw": "",
-    "fetched_at": "2026-09-24T08:50:55.392469+00:00",
-    "processed": false
-  },
-  {
-    "id": "026650b7e38fd1e8",
-    "source_id": "eurlex_oj_l",
-    "fonte": "EUR-Lex — Gazzetta UE (Serie L)",
-    "paese": "EU",
-    "titolo_originale": "CELEX:22026D2011: Decision of the EEA Joint Committee No 173/2026 of 5 June 2026 amending Annex IX (Financial services) to the EEA Agreement [2026/2011]",
-    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:22026D2011",
-    "pubblicato": "2026-09-24T00:00:00+02:00",
-    "summary_raw": "",
-    "fetched_at": "2026-09-24T08:50:55.392557+00:00",
-    "processed": false
-  },
-  {
-    "id": "80bba5dac591b4f0",
-    "source_id": "agenzia_entrate",
-    "fonte": "Agenzia delle Entrate",
-    "paese": "IT",
-    "titolo_originale": "Accertamento delle medie dei cambi delle valute estere relative al mese di agosto 2026 (provvedimento)",
-    "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10288340/Provvedimento+cambi+valute+estere+agosto+2026+-+Per+pubblicazione/1947e342-098d-41cb-692d-7802613a0a25",
-    "pubblicato": "2026-09-24T00:00:00+00:00",
-    "summary_raw": "",
-    "fetched_at": "2026-09-24T08:50:57.336665+00:00",
-    "processed": false
-  },
-  {
     "id": "80d652e5453c0202",
     "source_id": "eurlex_oj_l",
     "fonte": "EUR-Lex — Gazzetta UE (Serie L)",
@@ -141,7 +33,7 @@
     "pubblicato": "2026-09-28T00:00:00+02:00",
     "summary_raw": "",
     "fetched_at": "2026-09-28T10:14:07.092315+00:00",
-    "processed": false
+    "processed": true
   },
   {
     "id": "47a10b825b5724d4",
@@ -333,7 +225,7 @@
     "pubblicato": "2026-09-28T00:00:00+02:00",
     "summary_raw": "",
     "fetched_at": "2026-09-28T10:14:07.093653+00:00",
-    "processed": false
+    "processed": true
   },
   {
     "id": "3803a7dbf3bf7c7c",
@@ -5997,6 +5889,114 @@
     "pubblicato": "2026-12-05T11:01:15+00:00",
     "summary_raw": "Cambi di riferimento rilevati a titolo indicativo del giorno 20 novembre 2026 (26A06362)",
     "fetched_at": "2026-12-05T12:44:24.542399+00:00",
+    "processed": false
+  },
+  {
+    "id": "e6fe491f87ec5a58",
+    "source_id": "eurlex_oj_l",
+    "fonte": "EUR-Lex — Gazzetta UE (Serie L)",
+    "paese": "EU",
+    "titolo_originale": "CELEX:32016L0798R(11)",
+    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32016L0798R(11)",
+    "pubblicato": "2026-12-07T00:00:00+01:00",
+    "summary_raw": "The corrigendum does not concern the English version.",
+    "fetched_at": "2026-12-07T14:21:32.695051+00:00",
+    "processed": false
+  },
+  {
+    "id": "5d9cafe3889d8049",
+    "source_id": "eurlex_oj_l",
+    "fonte": "EUR-Lex — Gazzetta UE (Serie L)",
+    "paese": "EU",
+    "titolo_originale": "CELEX:32026D2575R(01): Corrigendum to Council Decision (CFSP) 2026/2575 of 16 November 2026 amending Decision 2014/145/CFSP concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine (OJ L, 2026/2575, 16.11.2026)",
+    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2575R(01)",
+    "pubblicato": "2026-12-07T00:00:00+01:00",
+    "summary_raw": "",
+    "fetched_at": "2026-12-07T14:21:32.695140+00:00",
+    "processed": false
+  },
+  {
+    "id": "1ab5b5759cd8ab03",
+    "source_id": "eurlex_oj_l",
+    "fonte": "EUR-Lex — Gazzetta UE (Serie L)",
+    "paese": "EU",
+    "titolo_originale": "CELEX:32026R2068: Commission Delegated Regulation (EU) 2026/2068 of 18 September 2026 supplementing Regulation (EU) 2022/2371 of the European Parliament and of the Council as regards the granting of partial access of third countries and international organisations to the functionalities of the digital platform for surveillance",
+    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2068",
+    "pubblicato": "2026-12-07T00:00:00+01:00",
+    "summary_raw": "",
+    "fetched_at": "2026-12-07T14:21:32.695215+00:00",
+    "processed": false
+  },
+  {
+    "id": "540afbad9a70ef95",
+    "source_id": "eurlex_oj_l",
+    "fonte": "EUR-Lex — Gazzetta UE (Serie L)",
+    "paese": "EU",
+    "titolo_originale": "CELEX:52026BP2676: Resolution (EU) 2026/2676 of the European Parliament of 21 October 2026 with observations forming an integral part of the decision on discharge in respect of the implementation of the general budget of the European Union for the financial year 2024, Section II – European Council and Council",
+    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:52026BP2676",
+    "pubblicato": "2026-12-07T00:00:00+01:00",
+    "summary_raw": "",
+    "fetched_at": "2026-12-07T14:21:32.695275+00:00",
+    "processed": false
+  },
+  {
+    "id": "405ccf6161439f3f",
+    "source_id": "eurlex_oj_l",
+    "fonte": "EUR-Lex — Gazzetta UE (Serie L)",
+    "paese": "EU",
+    "titolo_originale": "CELEX:32026B2675: Decision (EU) 2026/2675 of the European Parliament of 21 October 2026 on discharge in respect of the implementation of the general budget of the European Union for the financial year 2024, Section II – European Council and Council",
+    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026B2675",
+    "pubblicato": "2026-12-07T00:00:00+01:00",
+    "summary_raw": "",
+    "fetched_at": "2026-12-07T14:21:32.695344+00:00",
+    "processed": false
+  },
+  {
+    "id": "67b002b49fb5484f",
+    "source_id": "eurlex_oj_l",
+    "fonte": "EUR-Lex — Gazzetta UE (Serie L)",
+    "paese": "EU",
+    "titolo_originale": "CELEX:32026R2574R(01): Corrigendum to Council Implementing Regulation (EU) 2026/2574 of 16 November 2026 implementing Regulation (EU) No 269/2014 concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine (OJ L, 2026/2574, 16.11.2026)",
+    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2574R(01)",
+    "pubblicato": "2026-12-07T00:00:00+01:00",
+    "summary_raw": "",
+    "fetched_at": "2026-12-07T14:21:32.695399+00:00",
+    "processed": false
+  },
+  {
+    "id": "1843702a07dc48a5",
+    "source_id": "eurlex_oj_l",
+    "fonte": "EUR-Lex — Gazzetta UE (Serie L)",
+    "paese": "EU",
+    "titolo_originale": "CELEX:32026R2663: Commission Implementing Regulation (EU) 2026/2663 of 4 December 2026 on plants, plant products and other objects that may be moved within the Union with a plant passport associated with them in a way other than physical attachment",
+    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2663",
+    "pubblicato": "2026-12-07T00:00:00+01:00",
+    "summary_raw": "",
+    "fetched_at": "2026-12-07T14:21:32.695453+00:00",
+    "processed": false
+  },
+  {
+    "id": "5b2bffd178fb2595",
+    "source_id": "eurlex_oj_l",
+    "fonte": "EUR-Lex — Gazzetta UE (Serie L)",
+    "paese": "EU",
+    "titolo_originale": "CELEX:32026L2154: Commission Delegated Directive (EU) 2026/2154 of 25 September 2026 amending the Annexes to Directive 2008/68/EC of the European Parliament and of the Council to take into account scientific and technical progress",
+    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026L2154",
+    "pubblicato": "2026-12-07T00:00:00+01:00",
+    "summary_raw": "",
+    "fetched_at": "2026-12-07T14:21:32.695531+00:00",
+    "processed": false
+  },
+  {
+    "id": "772d2b8af3567319",
+    "source_id": "eurlex_oj_l",
+    "fonte": "EUR-Lex — Gazzetta UE (Serie L)",
+    "paese": "EU",
+    "titolo_originale": "CELEX:32026D2654: Commission Implementing Decision (EU) 2026/2654 of 3 December 2026 amending a number of implementing acts as regards the authorisation holders and their representatives in the Union for the placing on the market of products containing, consisting of or produced from certain genetically modified organisms (notified under document C(2026) 8456)",
+    "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2654",
+    "pubblicato": "2026-12-07T00:00:00+01:00",
+    "summary_raw": "",
+    "fetched_at": "2026-12-07T14:21:32.695589+00:00",
     "processed": false
   }
 ]
