@@ -129,7 +129,7 @@
     "pubblicato": "2026-09-28T00:00:00+02:00",
     "summary_raw": "The corrigendum does not concern the English version.",
     "fetched_at": "2026-09-28T10:14:07.093037+00:00",
-    "processed": false
+    "processed": true
   },
   {
     "id": "4f26856c474173b3",
@@ -321,7 +321,7 @@
     "pubblicato": "2026-09-29T00:00:00+02:00",
     "summary_raw": "",
     "fetched_at": "2026-09-29T10:11:09.184792+00:00",
-    "processed": false
+    "processed": true
   },
   {
     "id": "d80138207c9e02a6",
@@ -345,7 +345,7 @@
     "pubblicato": "2026-09-29T00:00:00+02:00",
     "summary_raw": "",
     "fetched_at": "2026-09-29T10:11:09.185003+00:00",
-    "processed": false
+    "processed": true
   },
   {
     "id": "8f0211f044ba1e8e",
