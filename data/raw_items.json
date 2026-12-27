@@ -117,7 +117,7 @@
     "pubblicato": "2026-09-29T00:00:00+02:00",
     "summary_raw": "",
     "fetched_at": "2026-09-29T10:11:09.185771+00:00",
-    "processed": false
+    "processed": true
   },
   {
     "id": "2bb387791445809e",
@@ -237,7 +237,7 @@
     "pubblicato": "2026-09-29T00:00:00+02:00",
     "summary_raw": "",
     "fetched_at": "2026-09-29T10:11:09.186772+00:00",
-    "processed": false
+    "processed": true
   },
   {
     "id": "8264a78f9146b61b",
@@ -249,7 +249,7 @@
     "pubblicato": "2026-09-29T00:00:00+02:00",
     "summary_raw": "",
     "fetched_at": "2026-09-29T10:11:09.186868+00:00",
-    "processed": false
+    "processed": true
   },
   {
     "id": "72b71de898c61109",
@@ -405,7 +405,7 @@
     "pubblicato": "2026-09-30T00:00:00+02:00",
     "summary_raw": "",
     "fetched_at": "2026-09-30T10:03:02.557510+00:00",
-    "processed": false
+    "processed": true
   },
   {
     "id": "2a435419450943f4",
